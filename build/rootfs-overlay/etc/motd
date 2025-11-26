@@ -1,0 +1,12 @@
+Bienvenue sur OffSec-AI — distribution offensive avec automatisation IA.
+
+Commandes clés :
+  offsecctl status        # résumé des services
+  offsecctl profile list  # profils d’outils installables
+  offsecctl ai plan       # pipeline IA reconnaissance -> exploitation
+
+Rappel : respectez les règles d’engagement et la législation en vigueur.
+
+
+
+

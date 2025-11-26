@@ -1,0 +1,74 @@
+═══════════════════════════════════════════════════════════════
+  COORDONNÉES DE CONNEXION HELIX NEXUS - RÉFÉRENCE RAPIDE
+═══════════════════════════════════════════════════════════════
+
+🌐 INTERFACE WEB
+   URL: http://localhost:5173
+   Port: 5173 (Vite par défaut)
+
+🔧 API BACKEND
+   URL: http://localhost:8000
+   Port: 8000
+   WebSocket: ws://localhost:8000/ws/nexus
+   Documentation: http://localhost:8000/docs
+
+🔐 IDENTIFIANTS
+   Code mission: 1337
+   Profil: Sélectionner dans l'interface (operator-01, etc.)
+
+═══════════════════════════════════════════════════════════════
+  DÉMARRAGE RAPIDE
+═══════════════════════════════════════════════════════════════
+
+1. Démarrer l'API:
+   Windows:  cd ui/api && run.bat
+   Linux/Mac: cd ui/api && ./run.sh
+   Manuel:    cd ui/api && python -m uvicorn main:app --reload --port 8000
+
+2. Démarrer l'interface:
+   cd ui/web && npm run dev
+
+3. Ouvrir dans le navigateur:
+   http://localhost:5173
+
+4. Se connecter:
+   - Sélectionner un profil
+   - Entrer le code: 1337
+   - Cliquer sur "Entrer"
+
+═══════════════════════════════════════════════════════════════
+  ENDPOINTS PRINCIPAUX
+═══════════════════════════════════════════════════════════════
+
+POST   /auth/login          - Connexion
+GET    /auth/verify          - Vérifier token
+POST   /events               - Publier événement
+GET    /healthz               - État de l'API
+GET    /ai/plans              - Lister les plans
+POST   /ai/plan               - Créer un plan
+POST   /ai/plans/{id}/run     - Exécuter un plan
+WS     /ws/nexus              - WebSocket temps réel
+
+═══════════════════════════════════════════════════════════════
+  VÉRIFICATIONS
+═══════════════════════════════════════════════════════════════
+
+✓ API démarrée: http://localhost:8000/healthz → {"status": "ok"}
+✓ Interface: http://localhost:5173 → Écran de login
+✓ WebSocket: ws://localhost:8000/ws/nexus → Connexion établie
+
+═══════════════════════════════════════════════════════════════
+
+Pour plus de détails, consultez: GUIDE_CONNEXION_HELIX.md
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,54 @@
+Screen {
+    background: #060b16;
+    color: #dff9ff;
+}
+
+.orbit-layout {
+    padding: 1;
+    gap: 1;
+}
+
+.orbit-row {
+    height: 1fr;
+    gap: 1;
+}
+
+.orbit-panel {
+    border: tall $accent;
+    padding: 1;
+    animation: pulse infinite 6s;
+    background: linear-gradient(#0d1b2a, #08111e);
+}
+
+.orbit-title {
+    text-transform: uppercase;
+    color: #7efcf7;
+    content-align: center middle;
+}
+
+.orbit-feed {
+    min-height: 5;
+    color: #e0e7ff;
+}
+
+#agent-overlay {
+    height: auto;
+    border: round #7a3cff;
+    padding: 1;
+    background: #120a1f 80%;
+}
+
+.agent-name {
+    color: #ffb7ff;
+    text-style: bold;
+}
+
+@keyframes pulse {
+    0% { border: tall #2241ff; }
+    50% { border: tall #7efcf7; }
+    100% { border: tall #2241ff; }
+}
+
+
+
+

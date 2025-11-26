@@ -1,0 +1,24 @@
+[project]
+name = "offsec-nexus-tui"
+version = "0.1.0"
+description = "Interface terminal Helix Nexus pour la distribution OffSec-AI"
+authors = [{ name = "OffSec-AI", email = "ops@offsec-ai.local" }]
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=0.62.0",
+    "rich>=13.7.0",
+    "websockets>=12.0",
+    "httpx>=0.26.0",
+]
+readme = "README.md"
+
+[project.scripts]
+offsec-nexus = "offsec_tui.app:run"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+
+
